@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "TRACE — GT7 Telemetry Suite: live dashboard, lap analyst, and race analyst for Gran Turismo 7.",
   "homepage": "https://gt7trace.netlify.app",
   "license": "MIT",
-  "url": "https://github.com/ransh2014/gt7telemtrace/releases/download/v1.6.0/gt7telem-windows.zip",
-  "hash": "c27bd6b446ab4126139f93c2c24e152377209d32b9726f5b6c6d6ee965618f13",
+  "url": "https://github.com/ransh2014/gt7telemtrace/releases/download/v1.6.1/gt7telem-windows.zip",
+  "hash": "e3c07d2031f144fa17f77dbbc8bb2b054d04c554d9714de790dbd282530819b1",
   "bin": "TRACE.exe",
   "shortcuts": [
     [
